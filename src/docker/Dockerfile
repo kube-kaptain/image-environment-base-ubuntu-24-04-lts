@@ -1,4 +1,4 @@
-FROM ubuntu:noble-20260113
+FROM ubuntu:noble-20261120.1
 # Always use the most specific tag possible
 
 # Architecture from build system (used for binary downloads)
