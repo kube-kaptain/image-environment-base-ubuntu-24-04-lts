@@ -40,6 +40,7 @@ RUN apt-get install \
     openssl \
     procps \
     time \
+    tzdata \
     -y --no-install-recommends
 RUN apt-get clean
 RUN rm -rf /var/lib/apt/lists/*
