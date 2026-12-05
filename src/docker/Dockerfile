@@ -99,6 +99,11 @@ ENV NOTIFY_WORK_BASE="/kd/work"
 ENV NOTIFY_CONFIG_BASE="/configmap"
 ENV NOTIFY_SECRETS_BASE="/secret"
 
+# Set timezone to UTC and locale to UTF-8 C, so times, sort order and character
+# handling don't depend on the base distro.
+ENV TZ="UTC"
+ENV LC_ALL="C.UTF-8"
+
 # Make the working dir writeable and set it as the workdir
 RUN chown kaptain:kaptain /kd/work
 WORKDIR /kd/work
